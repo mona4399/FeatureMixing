@@ -16,7 +16,7 @@
 
 <div>
     <h4 align="center">
-        • <a href="https://arxiv.org/abs/2505." target='_blank'>arXiv 2025</a> •
+        • <a href="https://arxiv.org/abs/2505.16985" target='_blank'>arXiv 2025</a> •
     </h4>
 </div>
 
@@ -38,13 +38,13 @@ The code and dataset will be available soon.
 
 ## Citation
 
-If you find our work useful in your research please consider citing our [paper](https://arxiv.org/abs/2505.):
+If you find our work useful in your research please consider citing our [paper](https://arxiv.org/abs/2505.16985):
 
 ```
 @article{liu2025fm,
     title={Extremely Simple Multimodal Outlier Synthesis for Out-of-Distribution Detection and Segmentation},
     author={Liu, Moru and Dong, Hao and Kelly, Jessica and Fink, Olga and Trapp, Mario},
-    journal={arXiv preprint arXiv:2505.},
+    journal={arXiv preprint arXiv:2505.16985},
     year={2025}
 }
 ```
