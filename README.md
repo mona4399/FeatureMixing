@@ -16,7 +16,7 @@
 
 <div>
     <h4 align="center">
-        • <a href="https://arxiv.org/abs/2505.16985" target='_blank'>arXiv 2025</a> •
+        • <a href="https://arxiv.org/abs/2505.16985" target='_blank'>NeurIPS 2025</a> •
     </h4>
 </div>
 
