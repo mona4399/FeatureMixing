@@ -96,7 +96,10 @@ python eval_video_flow_far_ood.py --postprocessor ebo --appen 'a2d_fm_best_' --d
 
 
 ### Multimodal OOD Segmentation
-The code and dataset for OOD Segmentation will be available soon.
+The code for OOD Segmentation will be available soon.
+
+The **CARLA-OOD** dataset is now available:  
+https://huggingface.co/datasets/Mona4399/CARLA_OOD
 
 
 ## Citation
