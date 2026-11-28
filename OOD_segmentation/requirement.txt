@@ -1,0 +1,13 @@
+torch==1.13.1
+torchvision==0.14.1
+numpy
+PyYAML==6.0.2
+tensorboardX==2.6.2.2
+scikit-learn
+scipy
+prettytable
+Pillow
+scikit-image
+plyfile
+nuscenes-devkit==1.1.11
+pyquaternion==0.9.9

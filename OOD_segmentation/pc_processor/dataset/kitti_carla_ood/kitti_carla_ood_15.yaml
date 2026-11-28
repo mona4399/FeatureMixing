@@ -1,0 +1,210 @@
+# This file is covered by the LICENSE file in the root of this project.
+name: "kitti_carla_ood"
+labels:
+  0: "Unlabeled"
+  1: "Building"
+  2: "Fence"
+  3: "Other"
+  4: "Pedestrian"
+  5: "Pole"
+  6: "RoadLine"
+  7: "Road"
+  8: "SideWalk"
+  9: "Vegetation"
+  10: "Vehicles"
+  11: "Wall"
+  12: "TrafficSign"
+  13: "Sky"
+  14: "Ground"
+  15: "Bridge"
+  16: "RailTrack"
+  17: "GuardRail"
+  18: "TrafficLight"
+  19: "Static"
+  20: "Dynamic"
+  21: "Water"
+  22: "Terrain"
+
+  
+color_map: #_rgb
+  0: [0, 0, 0]
+  1: [70, 70, 70]
+  2: [100, 40, 40]
+  3: [55, 90, 80]
+  4: [220, 20, 60]
+  5: [153, 153, 153]
+  6: [157, 234, 50]
+  7: [128, 64, 128]
+  8: [244, 35, 232]
+  9: [107, 142, 35]
+  10: [0, 0, 142]
+  11: [102, 102, 156]
+  12: [220, 220, 0]
+  13: [70, 130, 180]
+  14: [81, 0, 81]
+  15: [150, 100, 100]
+  16: [230, 150, 140]
+  17: [180, 165, 180]
+  18: [250, 170, 30]
+  19: [110, 190, 160]
+  20: [170, 120, 50]
+  21: [45, 60, 150]
+  22: [145, 170, 100]
+
+
+# content: # as a ratio with the total number of points # from semantic kitti
+content: 
+  0 : 0.0001 # "unlabeled", and others ignored
+  1 : 0.0201 # "Building"
+  2 : 0.0121 # "Fence" 
+  3 : 0.0001 # "Other"
+  4 : 0.0012  # "Pedestrian" 
+  5 : 0.0057 # "Pole" 
+  6 : 0.0208 # "RoadLine"
+  7 : 0.7600 # "Road"
+  8 : 0.0675 # "SideWalk"
+  9 : 0.00001 # "Vegetation" *
+  10 : 0.0339 # "Vehicles"
+  11 : 0.0055 # " Wall" *
+  12 : 0.0006 # "TrafficSign"
+  13 : 0.00001 # "Sky"
+  14 : 0.0048 # "Ground"
+  15 : 0.0022 # "Bridge"
+  16 : 0.00001 # "RailTrack"
+  17 : 0.0157 # "GuardRail"
+  18 : 0.00001 # "TrafficLight"
+  # 19 : 0.00001 # "Water"
+  # 20 : 0.0055 # "Terrain"
+
+# classes that are indistinguishable from single scan or inconsistent in
+# ground truth are mapped to their closest equivalent
+learning_map:
+  0: 0  # "Unlabeled" remains "Unlabeled"
+  1: 1  # "Building"
+  2: 2  # "Fence"
+  3: 0  # "Other"
+  4: 4  # "Pedestrian"
+  5: 5  # "Pole"
+  6: 6  # "RoadLine"
+  7: 7  # "Road"
+  8: 8  # "SideWalk"
+  9: 9  # "Vegetation"
+  10: 10 # "Vehicles"
+  11: 11 # "Wall"
+  12: 12 # "TrafficSign"
+  13: 0 # "Sky"
+  14: 14 # "Ground"
+  15: 0 # "Bridge"
+  16: 0 # "RailTrack"
+  17: 13 # "GuardRail"
+  18: 3 # "TrafficLight"
+  19: 15  # "Static" is mapped to "Unlabeled"
+  20: 15  # "Dynamic" is mapped to "Unlabeled"
+  21: 0 # "Water" is assigned 19
+  22: 0 # "Terrain" is assigned 20
+
+learning_map_inv:
+  0 : 0 # "Unlabeled", and others ignored
+  1 : 1  # "Building"
+  2 : 2  # "Fence"
+  3 : 18  # "Other"
+  4 : 4  # "Pedestrian"
+  5 : 5  # "Pole"
+  6 : 6  # "RoadLine"
+  7 : 7  # "Road"
+  8 : 8  # "SideWalk"
+  9 : 9  # "Vegetation"
+  10 : 10 # "Vehicles"
+  11 : 11 # "Wall"
+  12 : 12 # "TrafficSign"
+  13 : 17 # "Sky"
+  14 : 14 # "Ground"
+  # 15 : 15 # "Bridge"
+  # 16 : 16 # "RailTrack"
+  # 17 : 17 # "GuardRail"
+  # 18 : 18 # "TrafficLight"
+  # 19 : 21 # "Static" 
+  # 20 : 22 # "Dynamic"
+  # 21 : 19 # "Water"
+  # 22 : 20 # "Terrain"
+  
+
+learning_ignore:
+  0: True     # "Unlabeled"
+  1: False    # "Building"
+  2: False    # "Fence"
+  3: False    # "Other"
+  4: False    # "Pedestrian"
+  5: False    # "Pole"
+  6: False    # "RoadLine"
+  7: False    # "Road"
+  8: False    # "SideWalk"
+  9: False    # "Vegetation"
+  10: False   # "Vehicles"
+  11: False   # "Wall"
+  12: False   # "TrafficSign"
+  13: False   # "Sky"
+  14: False   # "Ground"
+  # 15: False   # "Bridge"
+  # 16: False   # "RailTrack"
+  # 17: False   # "GuardRail"
+  # 18: False   # "TrafficLight"
+  # 19 : False  # "Static" 
+  # 20 : False  # "Dynamic"
+  # 21: False   # "Water"
+  # 22: False   # "Terrain"
+
+
+
+
+mapped_class_name:
+  0: "Unlabeled"
+  1: "Building"
+  2: "Fence"
+  3: "TrafficLight"
+  4: "Pedestrian"
+  5: "Pole"
+  6: "RoadLine"
+  7: "Road"
+  8: "SideWalk"
+  9: "Vegetation"
+  10: "Vehicles"
+  11: "Wall"
+  12: "TrafficSign"
+  13: "GuardRail"
+  14: "Ground"
+  # 15: "Bridge"
+  # 16: "RailTrack"
+  # 17: "GuardRail"
+  # 18: "TrafficLight"
+  # 19: "Water"
+  # 20: "Terrain"
+  # -1: "Static or Dynamic"
+ 
+
+
+
+color_map_inv: # rgb
+  0: [0, 0, 0]
+  1: [70, 70, 70]
+  2: [100, 40, 40]
+  3: [55, 90, 80]
+  4: [220, 20, 60]
+  5: [153, 153, 153]
+  6: [157, 234, 50]
+  7: [128, 64, 128]
+  8: [244, 35, 232]
+  9: [107, 142, 35]
+  10: [0, 0, 142]
+  11: [102, 102, 156]
+  12: [220, 220, 0]
+  13: [70, 130, 180]
+  14: [81, 0, 81]
+  15: [150, 100, 100]
+  16: [230, 150, 140]
+  17: [180, 165, 180]
+  18: [250, 170, 30]
+  19: [45, 60, 150]
+  20: [145, 170, 100]
+  # -1: [0, 255, 0]
+ 
